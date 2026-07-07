@@ -1,0 +1,116 @@
+
+target/
+dbt_packages/
+logs/
+# ============
+# Python
+# ============
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+*.pyo
+*.pyd
+.MYPY_CACHE/
+.dmypy.json
+dmypy.json
+
+# Environnements virtuels
+venv/
+env/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+.env/
+.env.local/
+
+# Fichiers de configuration locaux
+config.ini
+config.local.ini
+secrets.json
+*.env
+
+# ============
+# IDE
+# ============
+# VSCode
+.vscode/
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iml
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_*
+
+# ============
+# OS
+# ============
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.nfs*
+
+# ============
+# Logs et temporaires
+# ============
+*.log
+*.tmp
+*.swp
+*.swo
+*~
+.cache/
+.temp/
+.tmp/
+
+# ============
+# Tests et coverage
+# ============
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+.nox/
+.coverage.*
+*.cover
+.hypothesis/
+.mypy_cache/
+
+# ============
+# Données et caches
+# ============
+.data/
+*.csv
+*.json
+*.sqlite
+*.db
+*.sqlite3
