@@ -1,0 +1,108 @@
+
+version: 2
+
+models:
+  - name: transform
+    description: "Dataset des trajets en taxi jaune de New York au cours de l'année 2024"
+    columns:
+      - name: tpep_pickup_datetime
+        description: "The date and time when the meter was engaged."
+        tests:
+          - not_null
+
+      - name: tpep_dropoff_datetime
+        description: "The date and time when the meter was disengaged."
+        data_tests:
+          - not_null
+
+      - name: trip_duration_minutes
+        description: "The duration of the trip in minutes."
+        tests:
+          - not_null
+
+      - name: trip_distance
+        description: "The distance of the trip in miles."
+        tests:
+          - not_null
+
+      - name: passenger_count
+        description: "The number of passengers in the vehicle."
+        tests:
+          - not_null
+          - dbt_expectations.expect_column_values_to_be_between:
+              arguments:
+                min_value: 1
+          - dbt_expectations.expect_column_values_to_be_of_type:
+              arguments:
+                column_type: BIGINT
+
+      - name: payment_method
+        description: "The payment method used for the trip."
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['Credit Card', 'Cash']
+
+      - name: store_and_fwd_flag
+        description: "Indicates whether the trip record was held in vehicle memory before sending to the vendor because the vehicle did not have a connection to the server."
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['N']
+
+      - name: PULocationID
+        description: "The TLC Taxi Zone in which the trip started."
+        tests:
+          - not_null
+
+      - name: DOLocationID  
+        description: "The TLC Taxi Zone in which the trip ended."
+        tests:
+          - not_null
+
+      - name: fare_amount
+        description: "The fare amount in USD."
+        tests:
+          - not_null
+
+      - name: total_amount
+        description: "The total amount charged to the passenger."
+        tests:
+          - not_null
+
+      - name: tip_amount
+        description: "The tip amount in USD."
+        tests:
+          - not_null
+
+      - name: tolls_amount
+        description: "The tolls amount in USD."
+        tests:
+          - not_null
+
+      - name: improvement_surcharge
+        description: "The improvement surcharge amount in USD."
+        tests:
+          - not_null
+
+      - name: congestion_surcharge
+        description: "The congestion surcharge amount in USD."
+        tests:
+          - not_null
+
+      - name: extra
+        description: "The extra charges amount in USD."
+        tests:
+          - not_null
+
+      - name: mta_tax
+        description: "The MTA tax amount in USD."
+        tests:
+          - not_null
+
+      - name: airport_fee
+        description: "The airport fee amount in USD."
+        tests:
+          - not_null

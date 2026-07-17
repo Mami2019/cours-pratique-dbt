@@ -84,3 +84,48 @@ Happy modeling!
 [0m10:25:53.046380 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000185A076AD50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000185A076AF90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000185A1868910>]}
 [0m10:25:53.046380 [debug] [MainThread]: Flushing usage events
 [0m10:25:53.813574 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m14:52:08.349528 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002870CFA2310>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000287118489D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002871190B2D0>]}
+
+
+============================== 14:52:08.355129 | 8ee48631-e938-49f2-8e02-3ec33c2b3d7c ==============================
+[0m14:52:08.355129 [info ] [MainThread]: Running with dbt=1.11.11
+[0m14:52:08.356139 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\rmamihaja\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt run', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m14:52:08.356139 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\rmamihaja\git_cours\cours-pratique-dbt\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m14:52:08.357646 [debug] [MainThread]: Command `dbt run` failed at 14:52:08.357646 after 0.19 seconds
+[0m14:52:08.358796 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028711841210>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000287107BC410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028711848690>]}
+[0m14:52:08.359788 [debug] [MainThread]: Flushing usage events
+[0m14:52:09.132880 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m14:57:25.058781 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027FBF8F0C50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027FC2F62690>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027FC4191550>]}
+
+
+============================== 14:57:25.062977 | d9e80b1a-7f0d-4abb-afa3-b2ea13aabb88 ==============================
+[0m14:57:25.062977 [info ] [MainThread]: Running with dbt=1.11.11
+[0m14:57:25.062977 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\rmamihaja\\.dbt', 'indirect_selection': 'eager', 'invocation_command': 'dbt run', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m14:57:25.064915 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\rmamihaja\git_cours\cours-pratique-dbt\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m14:57:25.064915 [debug] [MainThread]: Command `dbt run` failed at 14:57:25.064915 after 0.15 seconds
+[0m14:57:25.064915 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027FC4277DD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027FC4277F50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027FC4198550>]}
+[0m14:57:25.064915 [debug] [MainThread]: Flushing usage events
+[0m14:57:28.669635 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m18:42:39.831627 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022E902C7250>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022E92CD0450>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022E92B3AA50>]}
+
+
+============================== 18:42:39.834626 | 689c2644-7b6f-4ebd-8fa7-7ffac35f9645 ==============================
+[0m18:42:39.834626 [info ] [MainThread]: Running with dbt=1.11.11
+[0m18:42:39.835627 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\rmamihaja\\.dbt', 'indirect_selection': 'eager', 'use_colors': 'True', 'invocation_command': 'dbt test', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m18:42:39.836626 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\rmamihaja\git_cours\cours-pratique-dbt\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m18:42:39.837627 [debug] [MainThread]: Command `python -m dbt.cli.main test` failed at 18:42:39.837627 after 0.16 seconds
+[0m18:42:39.837627 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022E94C1B6D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022E94C1B790>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022E94C1B510>]}
+[0m18:42:39.838630 [debug] [MainThread]: Flushing usage events
+[0m18:42:40.467499 [debug] [MainThread]: An error was encountered while trying to flush usage events
