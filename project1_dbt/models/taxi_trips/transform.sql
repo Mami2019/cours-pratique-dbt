@@ -17,7 +17,14 @@ transformed_data AS (
     DATE_DIFF('minute', tpep_pickup_datetime, tpep_dropoff_datetime) as trip_duration_minutes,
     * EXCLUDE (passenger_count, payment_type)
     FROM filtered_data
-)
-SELECT *
+), 
+final_data AS (SELECT *, 
+CAST(tpep_pickup_datetime AS DATE) AS pickup_date,
+CAST(tpep_dropoff_datetime AS DATE) AS dropoff_date
 FROM transformed_data
+WHERE pickup_date >= '2024-01-01' AND pickup_date < '2025-01-01'
+AND dropoff_date >= '2024-01-01' AND dropoff_date < '2025-01-01'
+)
+SELECT * EXCLUDE (pickup_date, dropoff_date)
+FROM final_data
 WHERE trip_duration_minutes > 0
